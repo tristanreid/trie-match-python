@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "trie-match"
+version = "0.1.0"
+description = "A fast trie (prefix tree) for multi-pattern text scanning"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+    { name = "Tristan Reid", email = "tristan@tristancode.com" },
+]
+keywords = ["trie", "prefix-tree", "text-matching", "entity-detection", "pattern-matching"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/tristanreid/trie-match-python"
+Documentation = "https://tristancode.com/blog/trie-what-is-a-trie/"
+Repository = "https://github.com/tristanreid/trie-match-python"
+Issues = "https://github.com/tristanreid/trie-match-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/trie_match"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
